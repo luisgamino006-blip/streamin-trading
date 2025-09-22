@@ -1,0 +1,20 @@
+{
+  "name": "lightstreamer-server",
+  "version": "1.0.0",
+  "description": "Microservicio para recibir precios de IG Lightstreamer y exponer REST",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.11.0",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "firebase-admin": "^13.4.0",
+    "lightstreamer-client": "^7.3.2",
+    "moment-timezone": "^0.6.0"
+  }
+}
